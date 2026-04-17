@@ -1,0 +1,72 @@
+Definition
+    Encapsulation is the process of hiding data and controlling access to it using access modifiers and
+    methods.
+Core Concepts
+    1 Data hiding using private variables
+    2 Controlled access through methods
+    3 Use of access modifiers (private, protected, public)
+Why Encapsulation is Important
+    1 Prevents invalid data
+    2 Improves security
+    3 Enhances maintainability
+    4 Allows flexibility for future changes
+    5 Helps debugging
+Key Interview Points
+    1 Encapsulation is not only about private variables
+    2 Getters and setters are not mandatory
+    3 Encapsulation is about design, not just security
+Common Mistakes
+    1 Returning mutable objects directly
+    2 Using public variables
+    3 Exposing internal state
+Defensive Copying
+    Returning a copy of mutable objects to prevent modification of internal data.
+    Encapsulation vs Abstraction
+    Encapsulation hides data, while abstraction hides implementation details.
+Real-time Usage
+    1 Banking systems (balance protection)
+    2 Selenium Page Object Model
+    3 Secure systems like authentication
+Breaking Encapsulation
+    1 Using reflection (setAccessible(true))
+    2 Exposing mutable objects
+    3 Poor design with public variables
+BEAN CLASS:
+    A Bean class (JavaBean) is a special type of Java class that follows certain rules for encapsulation and reusability
+    A JavaBean is a class where all variables are private and accessed using public getter and setter methods.
+Rules of a Bean Class
+    1. Variables must be private
+    2. Provide public getters and setters
+    3. Must have a no-argument constructor
+    import java.io.Serializable;
+
+    public class Student implements Serializable {
+        private int id;
+        private String name;
+
+        public Student() {} // no-arg constructor
+
+        public int getId() {
+            return id;
+        }
+
+        public void setId(int id) {
+            this.id = id;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public void setName(String name) {
+            this.name = name;
+        }
+    }
+
+ Bean class is:
+     Fully encapsulated class ✔️
+     But not all encapsulated classes are beans ❌
+
+30-Second Interview Answer
+Encapsulation is the process of hiding data and controlling access to it using access modifiers and
+methods. It helps protect data, ensures validation, and improves maintainability.

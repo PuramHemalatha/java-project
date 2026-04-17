@@ -1,0 +1,136 @@
+
+🟢 Basic Conditional + Array Questions
+
+Check if a number exists in an array.
+
+Count how many times a specific number occurs in an array.
+
+Replace all negative numbers with 0.
+
+Replace all even numbers with -1.
+
+Find all numbers greater than a given number K.
+
+Count numbers divisible by 3 or 5.
+
+Find the maximum difference between two elements.
+
+Print elements greater than the average.
+
+Count duplicates in an array.
+
+Remove all occurrences of a given value.
+
+🟡 Intermediate Array Questions
+
+Check if the array is sorted or not.
+
+Move all zeros to the end of the array.
+
+Move all negative numbers to the beginning.
+
+Find the index of the first occurrence of an element.
+
+Find the index of the last occurrence of an element.
+
+Find missing number from 1 to N.
+
+Count pairs whose sum equals K.
+
+Find duplicate elements in an array.
+
+Count unique elements.
+
+Find difference between largest and smallest element.
+
+🟡 Loop Based Array Questions
+
+Print the array in reverse order without modifying it.
+
+Count how many elements are greater than their previous element.
+
+Find elements that are greater than both neighbors.
+
+Print running sum of array.
+
+Find product of all elements except itself (without division).
+
+Find maximum consecutive ones in a binary array.
+
+Count how many elements are smaller than the current element.
+
+Replace every element with its square.
+
+Find first repeating element.
+
+Find first non-repeating element.
+
+🟠 Common LeetCode Easy Array Problems
+
+Two Sum
+
+Remove Element
+
+Remove Duplicates from Sorted Array
+
+Maximum Subarray
+
+Contains Duplicate
+
+Best Time to Buy and Sell Stock
+
+Find Pivot Index
+
+Running Sum of 1D Array
+
+Find Numbers with Even Number of Digits
+
+Richest Customer Wealth
+
+(From LeetCode)
+
+🟠 HackerRank Style Array Questions
+
+Simple Array Sum
+
+Compare the Triplets
+
+Mini-Max Sum
+
+Plus Minus
+
+Birthday Cake Candles
+
+Left Rotation
+
+Array Manipulation (simplified version)
+
+Diagonal Difference
+
+Sparse Arrays
+
+Breaking the Records
+
+(From HackerRank)
+
+🔵 Additional Practice Questions
+
+Find the kth largest element in an array.
+
+Find the kth smallest element in an array.
+
+Rotate array left by 1 position.
+
+Rotate array right by 1 position.
+
+Count how many subarrays have sum = K (brute force).
+
+Find maximum element in each subarray of size K (brute force).
+
+Count subarrays with even sum.
+
+Find subarray with maximum sum using loops only.
+
+Print all subarrays of an array.
+
+Find length of longest increasing subarray.
